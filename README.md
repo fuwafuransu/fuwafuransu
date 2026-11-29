@@ -5,12 +5,12 @@
 
 
 
-𓇬  ׄ 　fr/at/he , rough italian + hebrew speaking but mainly english and french . israeli dni　𓈒  ֔ 　ᦡ
+𓇬  ׄ ⠀⠀　fr/at/he , rough italian + hebrew speaking but mainly english and french . israeli dni　𓈒  ֔ 　ᦡ
 
-݁ ෫ൢ . ֗   and maybe I'm tired of you running your mouth, and maybe I don’t have the guts to spell it out  ✵  east coast - alex g 
+݁ ෫ൢ . ֗  ⠀⠀ and maybe I'm tired of you running your mouth, and maybe I don’t have the guts to spell it out⠀⠀✵⠀⠀east coast - alex g 
 
-𒋲      not rp . syshost, yumeshipper .. france fictive check fourth link for fictkins + yumes
+𒋲 ⠀⠀⠀⠀not rp . syshost, yumeshipper .. france fictive check fourth link for fictkins + yumes
 
-⌣⌣ ㅤ　𓈒ֵ۫  ﾉᛝ❘ 　　i am sensitive. always iwc . narcoleptic + schizophrenic , please don't call me "schizo" it makes me uncomf
+⌣⌣⠀⠀⠀⠀𓈒ֵ۫  ﾉᛝ❘⠀⠀⠀⠀⠀⠀i am sensitive. always iwc . narcoleptic + schizophrenic , please don't call me "schizo" it makes me uncomf
    
- ✄      :   i ship things i like  .. dni yumes of france or my fictkins unless close   ∿    
+ ✄⠀⠀⠀⠀:⠀⠀⠀⠀i ship things i like  .. dni yumes of france or my fictkins unless close   ∿    
