@@ -1,4 +1,4 @@
-## NOTE : PLEASE do not involve me in the drama at spawn. I hardly know anybody here, I am aware of the situations at hand, I do not need it brought up to me
+## NOTE : PLEASE do not bring up any previous drama to me
 
 <img width="600" height="343" alt="download (8)" src="https://github.com/user-attachments/assets/64bb3a76-2ed5-408d-812b-ce21c7b0dd67" />
 <img width="600" alt="image" src="https://github.com/user-attachments/assets/bd164ed8-fbea-4ffe-aa97-b15f8e1d306a" />
