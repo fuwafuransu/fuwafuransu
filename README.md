@@ -13,4 +13,4 @@
 
 ⌣⌣⠀⠀⠀⠀𓈒ֵ۫  ﾉᛝ❘⠀⠀⠀⠀⠀⠀i am sensitive. always iwc . narcoleptic + schizophrenic , please don't call me "schizo" it makes me uncomf
    
- ✄⠀⠀⠀⠀:⠀⠀⠀⠀i ship things i like  .. dni yumes of france or my fictkins unless close   ∿    
+ ✄⠀⠀⠀⠀:⠀⠀⠀⠀i ship things i like  .. iwc or dni yumes of france or my fictkins unless close   ∿    
